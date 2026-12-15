@@ -1,0 +1,1 @@
+<a class="card" href="detail.php?id=<?= (int)$r['id'] ?>"><img src="<?= gambar($r['gambar']) ?>" alt="<?= e($r['nama']) ?>"><div class="cb"><small><?= e($r['kategori']) ?></small><h3><?= e($r['nama']) ?></h3><b><?= rupiah($r['harga']) ?></b></div></a>
